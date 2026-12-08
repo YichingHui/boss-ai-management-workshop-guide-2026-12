@@ -280,3 +280,13 @@
 .button[hidden] {
   display: none;
 }
+
+/* Static image candidate for clients that select the first image in HTML. */
+.share-thumbnail {
+  position: absolute;
+  left: -10000px;
+  width: 512px;
+  height: 512px;
+  max-width: none;
+  pointer-events: none;
+}
